@@ -1,162 +1,163 @@
 # MultiAi — Many AIs. One Project. 💬🤖
 
-**MultiAi ek free multi-AI workspace hai jahan log apni khud ki API keys daalte hain aur kai saare AIs ko ek saath lagakar ek hi project karwate hain.**
+**MultiAi is a free multi-AI workspace where people add their own API keys and make many AIs work together on a single project.**
 
 > Add your own API keys (OpenAI, Gemini, DeepSeek, Claude & custom endpoints), give each AI a nickname, role and ₹ budget — then run them alone, as a team, or one-after-another like a real team working on your project.
 
-🌐 **Live website:** `https://<your-username>.github.io/<repo-name>/` *(GitHub Pages par free host hoti hai — setup neeche hai)*
+🌐 **Live website:** https://RehanBuildsproject.github.io/MultiAi/ *(free hosting on GitHub Pages — setup below)*
 
-📱 **Mobile-friendly:** phone, tablet aur computer — teeno par chalti hai. Koi app install nahi karna, browser me hi khulti hai.
-
----
-
-## Ye website hai kis cheez ki? (Samjho asaan bhasha me)
-
-Socho tumhe ek chhota project karwana hai — jaise ek website banana.
-
-- Ek AI sirf **design** karega
-- Dusra AI **code** likhega
-- Teesra AI **galtiyan check** karega
-
-Har AI ko tum khud select karte ho, use ek **naam (nickname)** dete ho, ek **kaam (role)** dete ho, aur ek **budget (₹)** dete ho. Phir tum ek message likhte ho, aur saare AI apna-apna hissa karke **ek final jawab** de dete hain.
-
-**Sabse important baat:** Is website me koi ready-made AI nahi hai. Har insaan **apni khud ki API key** daalta hai (OpenAI / Gemini / DeepSeek / Claude ki), isliye jawab hamesha **real AI** se aata hai — koi nakli/demo jawab nahi banta.
+📱 **Mobile-friendly:** works on phone, tablet and computer — no app install needed, opens right in the browser.
 
 ---
 
-## Kaise kaam karta hai? (3 steps)
+## What is this website about? (Simple explanation)
+
+Imagine you want to get a small project done — like building a website.
+
+- One AI will only **design** it
+- Another AI will **write the code**
+- A third AI will **check for mistakes**
+
+You choose every AI yourself, give it a **nickname**, a **role (job)**, and a **budget (₹)**. Then you type one message, and all the AIs do their part and give you **one final answer**.
+
+**The most important thing:** There is no ready-made AI inside this website. Every person adds **their own API key** (OpenAI / Gemini / DeepSeek / Claude), so every answer always comes from a **real AI** — no fake or demo answers.
+
+---
+
+## How does it work? (3 steps)
 
 ```
-Step 1: Apni API key add karo     → Settings → Add AI Agent
-Step 2: Har AI ko naam + kaam do  → jaise "designer", "coder", "writer"
-Step 3: Message likho            → saare AI milkar project kar dete hain
+Step 1: Add your API key          -> Settings -> Add AI Agent
+Step 2: Give each AI a name + job -> e.g. "designer", "coder", "writer"
+Step 3: Type a message            -> all AIs work together on your project
 ```
 
 ### Example — Team mode
 
-Tum likhte ho:
+You write:
 
 ```
-designer: Meri shop ke liye ek landing page design karo
-coder: Designer ke design ko HTML/CSS me badlo
-writer: Us page ke liye Hindi + English text likho
+designer: Design a landing page for my shop
+coder: Convert the designer's design into HTML/CSS
+writer: Write Hindi + English text for that page
 ```
 
-Aur teeno AI **ek ke baad ek** kaam karke ek hi final result denge. Tumhe alag-alag chat karne ki tension nahi.
+And all three AIs work **one after another** and give you one final result. No need to chat with them separately.
 
 ---
 
 ## ✨ Features
 
-- 🤖 **Kai AI ek saath** — OpenAI, Gemini, DeepSeek, Claude aur koi bhi custom API
-- 🏷️ **Nickname + Role** — har AI ka naam aur kaam tum decide karte ho
-- 💰 **₹ Budget control** — har AI par kharcha limit; budget khatam ho to app ruk kar poochta hai (dusra AI lo / budget badhao / skip karo)
-- 👥 **Team Mode / Single Mode** — saare AI ek saath, ya sirf ek sabse sasta AI
-- 🔗 **Sequential pipeline** — `naam: kaam` likhkar AI ko line me lagao; har AI pichle AI ka kaam dekhta hai
-- 👋 **Smart casual routing** — "hi", "thanks", "kaise ho" jaise chhote message sirf sabse saste AI ko jaate hain, budget bachta hai
-- ⏹️ **Stop button** — chal raha AI beech me rok sakte ho
-- 📎 **File attach karo** — photo/document lagao, text file ka hissa prompt me jud jata hai
-- ⬇️ **Download ZIP** — final jawab + code blocks ek ZIP me download karo, Copy button bhi hai
-- 💬 **Chat history save** — purani chats sidebar me milti hain
-- 📱 **Mobile par bhi perfect** — chhoti screen par sidebar band ho jata hai, buttons bade aur touch-friendly hain
-- 🔒 **Keys tumhare control me** — keys browser me encrypted save hoti hain; proxy lagao to keys server (Cloudflare) me chhup jati hain
+- 🤖 **Many AIs together** — OpenAI, Gemini, DeepSeek, Claude and any custom API
+- 🏷️ **Nickname + Role** — you decide each AI's name and job
+- 💰 **₹ Budget control** — spending limit for every AI; when a budget finishes, the app stops and asks (use another AI / increase budget / skip)
+- 👥 **Team Mode / Single Mode** — all AIs together, or only the single cheapest AI
+- 🔗 **Sequential pipeline** — line up AIs with `nickname: task`; every AI sees the previous AI's work
+- 👋 **Smart casual routing** — short messages like "hi", "thanks", "kaise ho" go only to the cheapest AI, saving budget
+- ⏹️ **Stop button** — stop a running AI in between
+- 📎 **Attach files** — attach a photo/document; text files are added to the prompt
+- ⬇️ **Download ZIP** — download the final answer + code blocks in one ZIP; Copy button included
+- 💬 **Saved chat history** — old chats are available in the sidebar
+- 📱 **Mobile-friendly** — sidebar closes automatically on small screens, buttons are big and touch-friendly
+- 🔒 **Keys under your control** — keys are saved encrypted in the browser; with the proxy, keys stay hidden in the server (Cloudflare)
 
 ---
 
-## 🚀 Website ko live kaise karein? (Sirf ek baar — 10 minute)
+## 🚀 How to put this website live (only once — 10 minutes)
 
-### Part 1 — GitHub Pages par daalo (free)
+### Part 1 — GitHub Pages (free)
 
-1. [github.com](https://github.com) par new repository banao — naam rakho `multiai`
-2. Is ZIP ki **saari files** (jo dikhe, sab) repository me upload karo — koi extra folder mat banao, files seedha repo root me jani chahiye
-3. Repo → **Settings → Pages** → Source me **GitHub Actions** select karo
-4. Repo → **Actions** tab me 2–3 minute wait karo, jab tak hara **✓ tick** na aaye
-5. Website live hai: `https://<tumhara-username>.github.io/multiai/`
+1. Create a new repository on [github.com](https://github.com) — name it `MultiAi`
+2. Upload **all files** from this ZIP into the repository — no extra folder, files must go directly into the repo root
+3. Repo → **Settings → Pages** → Source → select **GitHub Actions**
+4. Also create the file `.github/workflows/deploy.yml` (full code is inside this ZIP as `deploy.yml` — GitHub's website cannot upload folders, so create it manually with **Add file → Create new file** and paste the code)
+5. Repo → **Actions** tab → wait 2–3 minutes until the green **✓ tick** appears
+6. Website is live at: **https://RehanBuildsproject.github.io/MultiAi/**
 
-### Part 2 — Cloudflare Proxy lagao (free, keys safe rakhne ke liye)
+### Part 2 — Cloudflare Proxy (free, optional but recommended)
 
-> Ye step **optional** hai. Bina iske bhi website chalegi (har user apni key khud daalega). Lekin agar tum chahte ho ki tumhari keys browser me na dikhen, to ye lagao.
+> This step is **optional**. The website works without it (every user adds their own key). Use it if you want your keys to stay hidden on the server instead of the browser.
 
-1. [dash.cloudflare.com](https://dash.cloudflare.com) → free signup → **Workers & Pages → Create → Worker** → naam `multiai-proxy` → Deploy
-2. **Edit code** → purana code hata kar `worker.js` ka saara content paste karo → Deploy
-3. Worker → **Settings → Variables and Secrets** → Secret add karo (sirf jo use karte ho):
-   - `OPENAI_API_KEY` — platform.openai.com se
-   - `GEMINI_API_KEY` — aistudio.google.com se
-   - `DEEPSEEK_API_KEY` — platform.deepseek.com se
-   - `ANTHROPIC_API_KEY` — console.anthropic.com se
-4. Worker URL copy karo — jaisa dikhega: `https://multiai-proxy.<tumhara-subdomain>.workers.dev`
-5. Website kholo → **Settings → General & Budgets** → **Proxy URL** me wo URL paste karo
-6. Ab agent add karte waqt **API Key wala khana khaali chhod do** — proxy server ki key auto-use hogi ✅
+1. [dash.cloudflare.com](https://dash.cloudflare.com) → free signup → **Workers & Pages → Create → Worker** → name it `multiai-proxy` → Deploy
+2. **Edit code** → delete the old code → paste the full contents of `worker.js` → Deploy
+3. Worker → **Settings → Variables and Secrets** → add secrets (only the ones you use):
+   - `OPENAI_API_KEY` — from platform.openai.com
+   - `GEMINI_API_KEY` — from aistudio.google.com
+   - `DEEPSEEK_API_KEY` — from platform.deepseek.com
+   - `ANTHROPIC_API_KEY` — from console.anthropic.com
+4. Copy your worker URL — it looks like: `https://multiai-proxy.<your-subdomain>.workers.dev`
+5. Open the website → **Settings → General & Budgets** → paste that URL in **Proxy URL**
+6. Now, while adding an agent, **leave the API Key field empty** — the proxy server key will be used automatically ✅
 
-**Extra safety (agar link kisi aur ko bhi dena hai):** Cloudflare me ek secret `APP_SECRET` (koi bhi strong password) add karo, aur Proxy URL me `?secret=<wahi-password>` jod do. Bina password ke koi tumhare credits nahi uda payega.
-
----
-
-## 📱 Kya ye mobile par chalega?
-
-**Haan, bilkul chalega.** ✅
-
-- Koi app download nahi karna — phone ke browser (Chrome/Safari) me link kholo, bas
-- Chhoti screen par sidebar auto-band ho jata hai, message box aur buttons bade hain
-- Settings page mobile par scroll ho jata hai, saari cheezein touch se kaam karti hain
-- Chat aur settings tumhare phone ke browser me save rehte hain
-
-*Chhoti si note:* Mobile par typing ke liye chhoti si keyboard aati hai — ye normal hai. Bade kaam (lambe code) ke liye computer zyada comfortable rahega, lekin chhote project mobile par aaram se ho jayenge.
+**Extra safety (if you share your website link with others):** Add a secret named `APP_SECRET` (any strong password) in Cloudflare, and add `?secret=<that-same-password>` to the Proxy URL in the website settings. Without the password, nobody can spend your credits.
 
 ---
 
-## Roz kaise use karein?
+## 📱 Does it work on mobile?
 
-1. **Settings → Add AI Agent** — provider chuno, model ID likho, nickname + role do, budget ₹ set karo
-2. **API key** daalo (ya proxy laga hai to khaali chhodo)
-3. Chat box ke upar **pills** se decide karo kaun sa AI on hai
-4. **Team / Single** toggle se mode chuno
-5. Message likho aur **Send** dabao — Stop button se beech me rok bhi sakte ho
-6. Jawab pasand aaye to **Copy** ya **Download ZIP** kar lo
+**Yes, absolutely.** ✅
+
+- No app download needed — just open the link in your phone browser (Chrome/Safari)
+- On small screens the sidebar closes automatically, and buttons are big and touch-friendly
+- The Settings page scrolls smoothly on mobile, and everything works with touch
+- Chats and settings are saved in your phone browser
+
+*Small note:* Typing on a phone keyboard is normal. For big work (long code) a computer is more comfortable, but small projects work easily on mobile.
+
+---
+
+## How to use it daily?
+
+1. **Settings → Add AI Agent** — choose a provider, enter the model ID, give a nickname + role, set the ₹ budget
+2. **Add your API key** (leave it empty if you have set up the proxy)
+3. Use the **pills** above the chat box to decide which AIs are ON
+4. Choose **Team / Single** mode with the toggle
+5. Type your message and press **Send** — you can stop in between with the Stop button
+6. If you like the answer, press **Copy** or **Download ZIP**
 
 ### Supported providers & model IDs (examples)
 
-| Provider | Model ID example |
+| Provider | Example model ID |
 |---|---|
 | OpenAI | `gpt-4o-mini`, `gpt-4o`, `gpt-4.1` |
 | Gemini | `gemini-2.0-flash`, `gemini-1.5-flash` |
 | DeepSeek | `deepseek-chat`, `deepseek-reasoner` |
 | Claude | `claude-3-5-sonnet-20241022` |
-| Custom | koi bhi OpenAI-compatible HTTPS endpoint |
+| Custom | Any OpenAI-compatible HTTPS endpoint |
 
-> ⚠️ Model ID hamesha apne account ki exact ID likhna — galat ID par provider error dega.
-
----
-
-## ❓ Aksar poochhe jaane wale sawal (FAQ)
-
-**Q: API key kahan se milegi?**
-Har provider ki website se free/paid key banti hai (upar table me links diye hain). Key matlab tumhara personal password AI ke liye — isko kisi ko mat bhejo.
-
-**Q: Kya ye bilkul free hai?**
-Website aur proxy (GitHub Pages + Cloudflare) **bilkul free** hain. Lekin AI providers apne tokens ke paise lete hain — isliye ₹ budget lagaya gaya hai taaki kharcha control me rahe. Kuch providers ka free tier bhi hota hai.
-
-**Q: Kya demo/nakli jawab aate hain?**
-Nahi. Demo mode hai hi nahi. Key nahi daali to saaf error aayega — jawab hamesha real API se aata hai.
-
-**Q: Meri key safe hai?**
-Keys browser me encrypted save hoti hain. Aur proxy lagane se keys Cloudflare ke secrets me chhup jati hain — browser me dikhti hi nahi. Phir bhi: apni key screenshot me kisi ko mat bhejo.
-
-**Q: Mobile par chalega?**
-Haan — phone, tablet, computer sab par. Upar "Mobile" wala section dekho.
+> ⚠️ Always enter the exact model ID from your own account — a wrong ID will give a provider error.
 
 ---
 
-## 💻 Local par chalana (developers ke liye)
+## ❓ Frequently Asked Questions (FAQ)
 
-Node.js 18.18+ chahiye:
+**Q: Where do I get an API key?**
+Every provider gives a key from its own website (links are in Part 2 above). Think of the key as your personal password for the AI — never share it with anyone, and never send it in a screenshot.
+
+**Q: Is it completely free?**
+The website and the proxy (GitHub Pages + Cloudflare) are **completely free**. But AI providers charge for the tokens you use — that is why ₹ budgets are given, so spending stays under your control. Some providers also have a free tier.
+
+**Q: Are there demo/fake answers?**
+No. There is no demo mode at all. If no key is added, you will see a clear error — answers always come from a real API.
+
+**Q: Is my key safe?**
+Keys are saved encrypted in the browser. And if you set up the proxy, keys stay in Cloudflare secrets and never appear in the browser at all. Still, never share your key in a screenshot.
+
+**Q: Does it work on mobile?**
+Yes — phone, tablet and computer. See the "Does it work on mobile?" section above.
+
+---
+
+## 💻 For developers (run locally)
+
+Node.js 18.18+ is required:
 
 ```bash
 npm install
 npm run dev
 ```
 
-Phir terminal me dikha local URL kholo. Tests aur lint:
+Then open the local URL printed by Vite. Tests and lint:
 
 ```bash
 npm test
@@ -168,10 +169,10 @@ npm run build
 
 ## 🔒 Privacy
 
-- Koi login nahi, koi database nahi, koi tracking nahi
-- Chats aur files tumhare browser me save hoti hain
-- Messages sirf usi AI provider ko jaate hain jise tumne select kiya hai (proxy ke through, agar lagaya hai)
+- No login, no database, no tracking
+- Chats and files are saved in your browser
+- Messages go only to the AI provider you selected (through your proxy, if you set one up)
 
 ## 📄 License
 
-MIT — see LICENSE. Free to use, copy, modify aur share karne ke liye.
+MIT — see [LICENSE](LICENSE). Free to use, copy, modify and share.
