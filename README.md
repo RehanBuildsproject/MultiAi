@@ -78,7 +78,7 @@ Aur teeno AI **ek ke baad ek** kaam karke ek hi final result denge. Tumhe alag-a
 > Ye step **optional** hai. Bina iske bhi website chalegi (har user apni key khud daalega). Lekin agar tum chahte ho ki tumhari keys browser me na dikhen, to ye lagao.
 
 1. [dash.cloudflare.com](https://dash.cloudflare.com) → free signup → **Workers & Pages → Create → Worker** → naam `multiai-proxy` → Deploy
-2. **Edit code** → purana code hata kar [`worker.js`](worker.js) ka saara content paste karo → Deploy
+2. **Edit code** → purana code hata kar `worker.js` ka saara content paste karo → Deploy
 3. Worker → **Settings → Variables and Secrets** → Secret add karo (sirf jo use karte ho):
    - `OPENAI_API_KEY` — platform.openai.com se
    - `GEMINI_API_KEY` — aistudio.google.com se
@@ -174,4 +174,4 @@ npm run build
 
 ## 📄 License
 
-MIT — see [LICENSE](LICENSE). Free to use, copy, modify aur share karne ke liye.
+MIT — see LICENSE. Free to use, copy, modify aur share karne ke liye.
