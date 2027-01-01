@@ -1,0 +1,11 @@
+# Optional: deploy this worker from CLI instead of the dashboard.
+#   cd proxy && npx wrangler login && npx wrangler deploy
+#   npx wrangler secret put OPENAI_API_KEY
+#   npx wrangler secret put GEMINI_API_KEY
+#   npx wrangler secret put DEEPSEEK_API_KEY
+#   npx wrangler secret put ANTHROPIC_API_KEY
+#   npx wrangler secret put APP_SECRET   # optional shared secret
+name = "multiai-proxy"
+main = "worker.js"
+compatibility_date = "2024-11-01"
+workers_dev = true
